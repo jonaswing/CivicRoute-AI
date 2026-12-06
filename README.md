@@ -28,7 +28,7 @@ The model reached about 74% accuracy on the test set. Illegal dumping and water 
 
 ## Next steps
 
-The predictions from the model should be used as suggestions. The employee should still assess unsure cases, specially for potholes and water leaks.
+The predictions from the model should be used as suggestions. The employee should still assess unsure cases, especially for potholes and water leaks.
 
 ## Requirements
 Python 3.11 with pandas, numpy, matplotlib, scikit-learn and tensorflow installed.
