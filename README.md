@@ -24,7 +24,7 @@ It reads the csv file in the data folder "data/civic_requests_prepared.csv". Cha
 
 ## Results
 
-The model reached about 74% accuracy on the test set. Illegal dumping and water leaks were predicted correctly most reliably. Potholes were often mixed up with broken streetlights or water leaks. The model predicted two water leaks as broken streetlights.
+The model reached about 74% accuracy on the test set. Illegal dumping and water leaks were predicted correctly most reliably. Potholes were often mixed up with broken streetlights or water leaks. The model predicted two water leaks as broken streetlights. The training and validation curves are saved in outputs/training_curves.png.
 
 ## Next steps
 
